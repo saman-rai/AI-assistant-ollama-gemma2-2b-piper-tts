@@ -1,0 +1,7 @@
+send user text input to ollama with gemma2:2b already installed in this machine i have
+   in this raspberry pi 4 model b with 4gb ram. The text response       
+  received from gemma2:2b must to converted into speech using piper, and
+   play it. There is the .onnx file of the voice i want to use, that i  
+  got from piper. use python for this project. install required packages
+   such as piper-tts. In future user will not provide input in text but 
+  in speech, which we will convert into text and feed into gemma2:2b  
